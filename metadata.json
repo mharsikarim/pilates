@@ -1,0 +1,8 @@
+{
+  "name": "Pilates Pro - بيلاتس برو",
+  "description": "منصة احترافية لحصص البيلاتس أونلاين، تدعم جميع المستويات مع نظام حجز ودفع متكامل باللغة العربية.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
